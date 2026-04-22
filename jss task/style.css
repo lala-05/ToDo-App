@@ -1,0 +1,85 @@
+* {
+  padding: 0px;
+  margin: 0px;
+  text-decoration: none;
+  list-style: none;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+body {
+  background-color: #e8e8e8;
+}
+
+.card-container {
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  .card {
+    background-color: #fff;
+    width: 50%;
+    padding: 20px 16px 16px;
+    border-radius: 12px;
+    text-align: center;
+    box-shadow: rgba(0, 0, 0, 0.25) 0px 25px 50px -12px;
+
+    .form-container {
+      margin-bottom: 16px;
+    }
+    .input-wrapper {
+      display: flex;
+    }
+
+    .todos {
+      margin-top: 12px;
+
+      .list-container {
+        display: flex;
+        flex-direction: column;
+        gap: 16px;
+      }
+
+      .list-item {
+        padding: 12px;
+        border-radius: 12px;
+        border: 1px solid lightgrey;
+        display: flex;
+        justify-content: space-between;
+      }
+      .buttons {
+        display: flex;
+        gap: 8px;
+      }
+      .btn-done,
+      .btn-remove {
+        border-radius: 50%;
+        border: none;
+        border: 0.5px solid lightgrey;
+        padding: 8px;
+      }
+      .content {
+        display: flex;
+        align-items: center;
+      }
+    }
+
+    .input {
+      background-color: #e8e8e8;
+      border: none;
+      outline: none;
+      width: 100%;
+      padding: 12px;
+      border-radius: 8px;
+    }
+    .btn-add {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      width: 50px;
+      border: none;
+      background-color: #ff5845;
+      border-radius: 8px;
+      font-size: 24px;
+    }
+  }
+}
